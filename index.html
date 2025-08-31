@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Combo Flash - Interactive Learning Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="background-animation">
+        <div class="floating-star"></div>
+        <div class="floating-star"></div>
+        <div class="floating-star"></div>
+        <div class="floating-star"></div>
+        <div class="floating-star"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-circle"></div>
+        <div class="floating-triangle"></div>
+        <div class="floating-triangle"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="glowing-title">⚡ WORD COMBO FLASH ⚡</h1>
+            <p class="subtitle pulse">Match words to create amazing combinations!</p>
+        </header>
+
+        <div class="setup-section" id="setupSection">
+            <div class="vocabulary-input">
+                <h2 class="section-title">🎯 Create Your Word Pairs</h2>
+                <div class="input-help">
+                    <p>Enter word pairs separated by commas. Each pair should be related words!</p>
+                    <p class="example">Example: sun,moon | cat,dog | hot,cold | happy,sad</p>
+                </div>
+                <textarea id="vocabularyList" placeholder="Enter word pairs:&#10;sun,moon&#10;cat,dog&#10;hot,cold&#10;happy,sad&#10;big,small&#10;fast,slow"></textarea>
+                <button id="startGame" class="btn-primary sparkle">Launch Game! 🚀</button>
+            </div>
+        </div>
+
+        <div class="game-section" id="gameSection" style="display: none;">
+            <div class="game-header rainbow-border">
+                <div class="score-display">
+                    <span class="score-label">SCORE</span>
+                    <span id="score" class="score-number">0</span>
+                </div>
+                <div class="combo-streak" id="comboStreak">
+                    <span class="streak-label">COMBO</span>
+                    <span id="streakCount" class="streak-number">0</span>
+                </div>
+                <div class="progress-display">
+                    <span id="currentRound">1</span> / <span id="totalRounds">0</span>
+                </div>
+            </div>
+
+            <div class="game-instruction">
+                <h3 class="instruction-text flash">Click matching word pairs to score combo points! ⚡</h3>
+            </div>
+
+            <div class="word-grid" id="wordGrid">
+                <!-- Word buttons will be dynamically generated here -->
+            </div>
+
+            <div class="feedback-area" id="feedbackArea"></div>
+
+            <div class="game-controls">
+                <button id="shuffleWords" class="btn-secondary">Shuffle 🔀</button>
+                <button id="newGame" class="btn-outline">New Game 🔄</button>
+            </div>
+        </div>
+
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <div class="results-content">
+                <h2 class="results-title celebration">🌟 AMAZING WORK! 🌟</h2>
+                <div class="final-stats">
+                    <div class="stat-card">
+                        <div class="stat-value" id="finalScore">0</div>
+                        <div class="stat-label">FINAL SCORE</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="maxCombo">0</div>
+                        <div class="stat-label">MAX COMBO</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" id="accuracy">0%</div>
+                        <div class="stat-label">ACCURACY</div>
+                    </div>
+                </div>
+                <button id="playAgain" class="btn-primary mega-button">Play Again! 🎮</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
